@@ -1,0 +1,15 @@
+cd batch_1
+mkdir src
+colcon build
+cd src
+ros2 pkg create my_robot_controller_9_sep --build-type ament_python --dependencies rcipy
+cd my_robot_controller_9_sep/
+cd my_robot_controller_9_sep
+ls __init__.py
+touch my_first_node.py 
+python3 my_first_node.py 
+./my_first_node.py 
+python3
+code .
+
+

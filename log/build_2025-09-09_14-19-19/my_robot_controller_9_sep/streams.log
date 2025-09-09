@@ -1,0 +1,33 @@
+[0.619s] Invoking command in '/home/administration/batch_1/src/my_robot_controller_9_sep': PYTHONPATH=/home/administration/batch_1/build/my_robot_controller_9_sep/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller_9_sep build --build-base /home/administration/batch_1/build/my_robot_controller_9_sep/build install --record /home/administration/batch_1/build/my_robot_controller_9_sep/install.log --single-version-externally-managed install_data
+[0.843s] running egg_info
+[0.844s] creating ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info
+[0.844s] writing ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/PKG-INFO
+[0.844s] writing dependency_links to ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/dependency_links.txt
+[0.844s] writing entry points to ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/entry_points.txt
+[0.844s] writing requirements to ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/requires.txt
+[0.845s] writing top-level names to ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/top_level.txt
+[0.845s] writing manifest file '../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/SOURCES.txt'
+[0.846s] reading manifest file '../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/SOURCES.txt'
+[0.847s] writing manifest file '../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info/SOURCES.txt'
+[0.847s] running build
+[0.847s] running build_py
+[0.847s] creating /home/administration/batch_1/build/my_robot_controller_9_sep/build
+[0.847s] creating /home/administration/batch_1/build/my_robot_controller_9_sep/build/lib
+[0.847s] creating /home/administration/batch_1/build/my_robot_controller_9_sep/build/lib/my_robot_controller_9_sep
+[0.847s] copying my_robot_controller_9_sep/__init__.py -> /home/administration/batch_1/build/my_robot_controller_9_sep/build/lib/my_robot_controller_9_sep
+[0.848s] running install
+[0.848s] running install_lib
+[0.848s] creating /home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages/my_robot_controller_9_sep
+[0.848s] copying /home/administration/batch_1/build/my_robot_controller_9_sep/build/lib/my_robot_controller_9_sep/__init__.py -> /home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages/my_robot_controller_9_sep
+[0.849s] byte-compiling /home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages/my_robot_controller_9_sep/__init__.py to __init__.cpython-310.pyc
+[0.849s] running install_data
+[0.849s] creating /home/administration/batch_1/install/my_robot_controller_9_sep/share/ament_index
+[0.850s] creating /home/administration/batch_1/install/my_robot_controller_9_sep/share/ament_index/resource_index
+[0.850s] creating /home/administration/batch_1/install/my_robot_controller_9_sep/share/ament_index/resource_index/packages
+[0.850s] copying resource/my_robot_controller_9_sep -> /home/administration/batch_1/install/my_robot_controller_9_sep/share/ament_index/resource_index/packages
+[0.850s] copying package.xml -> /home/administration/batch_1/install/my_robot_controller_9_sep/share/my_robot_controller_9_sep
+[0.850s] running install_egg_info
+[0.851s] Copying ../../build/my_robot_controller_9_sep/my_robot_controller_9_sep.egg-info to /home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages/my_robot_controller_9_sep-0.0.0-py3.10.egg-info
+[0.852s] running install_scripts
+[0.872s] writing list of installed files to '/home/administration/batch_1/build/my_robot_controller_9_sep/install.log'
+[0.895s] Invoked command in '/home/administration/batch_1/src/my_robot_controller_9_sep' returned '0': PYTHONPATH=/home/administration/batch_1/build/my_robot_controller_9_sep/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/administration/batch_1/install/my_robot_controller_9_sep/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller_9_sep build --build-base /home/administration/batch_1/build/my_robot_controller_9_sep/build install --record /home/administration/batch_1/build/my_robot_controller_9_sep/install.log --single-version-externally-managed install_data
